@@ -1,6 +1,6 @@
 Summary:	Free easy personal accounting for all
 Name:		homebank
-Version:	5.10.2
+Version:	5.10.4
 Release:	1
 Group:		Office
 License:	GPLv2+
